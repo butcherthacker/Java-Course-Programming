@@ -1,0 +1,60 @@
+"""
+-------------------------------------------------------
+testing.txt
+CP213 Documentation Lab Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID: 169 061 398
+Email: thac1398@mylaurier.ca
+Version: 2024-11-14
+-------------------------------------------------------
+"""
+
+Push Me
+Push Me
+Push Me
+Push Me
+Slider: 36
+Slider: 46
+Slider: 68
+Slider: 96
+Spinner: February
+Spinner: March
+Spinner: April
+Spinner: May
+Spinner: April
+Spinner: March
+Spinner: February
+Spinner: January
+Spinner: February
+Spinner: March
+Spinner: April
+Spinner: May
+Spinner: June
+Spinner: July
+Spinner: August
+Spinner: September
+Spinner: October
+Spinner: November
+Spinner: December
+Spinner: 
+Spinner: December
+Radio Button: Star Trek
+Radio Button: Star Wars
+Checkbox: [Mustard]
+Checkbox: [Mustard, Onions]
+Checkbox: [Mustard, Onions, Ketchup]
+Checkbox: [Mustard, Onions]
+Checkbox: [Mustard]
+Checkbox: []
+Checkbox: [Onions]
+Checkbox: [Onions, Ketchup]
+Checkbox: [Ketchup]
+Checkbox: [Ketchup, Mustard]
+Checkbox: [Mustard]
+Checkbox: [Mustard, Onions]
+Checkbox: [Onions]
+Checkbox: []
+Checkbox: [Ketchup]
+Checkbox: []
+Textbox: Red Fish Blue Fish Fish Fish Fish Fish
