@@ -1,0 +1,57 @@
+"""
+-------------------------------------------------------
+testing.txt
+CP213 Documentation Lab Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID: 169 061 398
+Email: thac1398@mylaurier.ca
+Version: 2024-10-30
+-------------------------------------------------------
+"""
+
+Print Example 1 - People:
+
+Snord, Cranston
+
+Sharma, Priyanka: 7384737
+
+Hakim, Abdul
+Department: History
+
+Rodrigues, Estevan
+Department: Philosophy
+
+----------------------------------------
+Print Example 2 - Sorted People:
+
+Hakim, Abdul
+Department: History
+
+Rodrigues, Estevan
+Department: Philosophy
+
+Sharma, Priyanka: 7384737
+
+Snord, Cranston
+
+
+========================================
+Task 1 - Add CAS:
+
+Chin, Li-meng: 9857478
+Course: CP213
+
+Hakim, Abdul
+Department: History
+
+McGarrity, Ivan
+Department: English
+Term: 201401
+
+Rodrigues, Estevan
+Department: Philosophy
+
+Sharma, Priyanka: 7384737
+
+Snord, Cranston
