@@ -1,0 +1,298 @@
+"""
+-------------------------------------------------------
+testing.txt
+CP213 Documentation Lab Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID: 169 061 398
+Email: thac1398@mylaurier.ca
+Version: 2024-10-02
+-------------------------------------------------------
+"""
+
+SingleLink Data Structures Tests
+
+Tests are of the form:
+  Test Operation {expected object}: actual object
+  Contents: [contents from front to rear]
+
+================================================================================
+Testing SingleStack
+----------------------------------------
+SingleStack<Integer> source = new SingleStack<>();
+  isEmpty {true}: true
+----------------------------------------
+Push objects: [18, 49, 33, 39, 16, 12, 16]
+  push: 18
+  push: 49
+  push: 33
+  push: 39
+  push: 16
+  push: 12
+  push: 16
+  isEmpty {false}: false
+  peek {16}: 16
+  Contents: [16, 12, 16, 39, 33, 49, 18]
+----------------------------------------
+source.splitAlternate(left, right)
+source
+  isEmpty {true}: true
+  Contents: []
+left
+  isEmpty {false}: false
+  peek {18}: 18
+  Contents: [18, 33, 16, 16]
+right
+  isEmpty {false}: false
+  peek {49}: 49
+  Contents: [49, 39, 12]
+----------------------------------------
+target.combine(left, right)
+target
+  isEmpty {false}: false
+  peek {16}: 16
+  Contents: [16, 12, 16, 39, 33, 49, 18]
+left
+  isEmpty {true}: true
+  Contents: []
+right
+  isEmpty {true}: true
+  Contents: []
+----------------------------------------
+Clear target
+  Pop {16}: 16
+  Pop {12}: 12
+  Pop {16}: 16
+  Pop {39}: 39
+  Pop {33}: 33
+  Pop {49}: 49
+  Pop {18}: 18
+
+----------------------------------------
+Test Stack with strings
+test
+string
+123
+abc
+xyz
+================================================================================
+Testing SingleQueue
+----------------------------------------
+SingleQueue<Integer> source = new SingleQueue<>();
+  isEmpty {true}: true
+----------------------------------------
+Insert objects: [8, 49, 5, 13, 10, 45, 18]
+  insert: 8
+  insert: 49
+  insert: 5
+  insert: 13
+  insert: 10
+  insert: 45
+  insert: 18
+  isEmpty {false}: false
+  peek {8}: 8
+  Contents: [8, 49, 5, 13, 10, 45, 18]
+----------------------------------------
+source.splitAlternate(left, right)
+source
+  isEmpty {true}: true
+  Contents: []
+left
+  isEmpty {false}: false
+  peek {8}: 8
+  Contents: [8, 5, 10, 18]
+right
+  isEmpty {false}: false
+  peek {49}: 49
+  Contents: [49, 13, 45]
+----------------------------------------
+target.combine(left, right)
+target
+  isEmpty {false}: false
+  peek {8}: 8
+  Contents: [8, 49, 5, 13, 10, 45, 18]
+left
+  isEmpty {true}: true
+  Contents: []
+right
+  isEmpty {true}: true
+  Contents: []
+----------------------------------------
+Clear target
+  remove {8}: 8
+  remove {49}: 49
+  remove {5}: 5
+  remove {13}: 13
+  remove {10}: 10
+  remove {45}: 45
+  remove {18}: 18
+
+----------------------------------------
+Test Queue with strings
+xyz
+abc
+123
+string
+test
+================================================================================
+Testing SinglePriorityQueue
+----------------------------------------
+SinglePriorityQueue<Integer> source = new SinglePriorityQueue<>();
+  isEmpty {true}: true
+----------------------------------------
+Insert objects: [4, 2, 3, 19, 2, 11, 46]
+  insert: 4
+  insert: 2
+  insert: 3
+  insert: 19
+  insert: 2
+  insert: 11
+  insert: 46
+  isEmpty {false}: false
+  peek {2}: 2
+  Contents: [2, 2, 3, 4, 11, 19, 46]
+----------------------------------------
+source.splitByKey(4, left, right)
+source
+  isEmpty {true}: true
+  Contents: []
+left
+  isEmpty {false}: false
+  peek {2}: 2
+  Contents: [2, 2, 3]
+right
+  isEmpty {false}: false
+  peek {4}: 4
+  Contents: [4, 11, 19, 46]
+----------------------------------------
+target.combine(left, right)
+target
+  isEmpty {false}: false
+  peek {2}: 2
+  Contents: [2, 2, 3, 4, 11, 19, 46]
+left
+  isEmpty {true}: true
+  Contents: []
+right
+  isEmpty {true}: true
+  Contents: []
+----------------------------------------
+Clear target
+  remove {2}: 2
+  remove {2}: 2
+  remove {3}: 3
+  remove {4}: 4
+  remove {11}: 11
+  remove {19}: 19
+  remove {46}: 46
+
+----------------------------------------
+Test Priority Queue with strings
+123
+abc
+string
+test
+xyz
+================================================================================
+Testing SingleList
+----------------------------------------
+SingleList<Integer> source = new SingleList<>();
+  isEmpty {true}: true
+----------------------------------------
+Append objects: [6, 23]
+  append: 6
+  append: 23
+  isEmpty {false}: false
+  peek {6}: 6
+  Contents: [6, 23]
+----------------------------------------
+prepend: 41
+  isEmpty {false}: false
+  peek {41}: 41
+  Contents: [41, 6, 23]
+----------------------------------------
+Insert objects: [6, 23]
+  insert: (1, 30)
+  insert: (2, 31)
+  insert: (3, 47)
+  insert: (4, 26)
+  isEmpty {false}: false
+  peek {41}: 41
+  Contents: [41, 30, 31, 47, 26, 6, 23]
+----------------------------------------
+contains 999 {false}: false
+contains 47 {true}: true
+----------------------------------------
+find 999 {null}: 
+find 47 {47}: 47
+----------------------------------------
+get 3 {47}: 47
+----------------------------------------
+index 47 {3}: 3
+index 999 {-1}: -1
+----------------------------------------
+max {47}: 47
+min {6}: 6
+----------------------------------------
+Contents: [41, 30, 31, 47, 26, 6, 23]
+  count 999 {0}: 0
+Contents: [75, 75, 75, 75, 75, 75, 75]
+  count 75 {7}: 7
+----------------------------------------
+Contents: [75, 75, 75, 75, 75, 75, 75]
+  clean {[75]}: [75]
+----------------------------------------
+Contents: [75, 75, 75, 75, 75, 75, 75]
+  removeMany 999 {[75, 75, 75, 75, 75, 75, 75]}: [75, 75, 75, 75, 75, 75, 75]
+  removeMany 75 {[]}: []
+----------------------------------------
+Contents: [41, 30, 31, 47, 26, 6, 23]
+  removeFront {41}: 41
+----------------------------------------
+Contents: [30, 31, 47, 26, 6, 23]
+  remove 999 {null}: null
+  remove 23 {23}: 23
+Contents: [30, 31, 47, 26, 6]
+----------------------------------------
+Contents: [41, 30, 31, 47, 26, 6, 23]
+  reverse {[23, 6, 26, 47, 31, 30, 41]}: [23, 6, 26, 47, 31, 30, 41]
+----------------------------------------
+Contents: [41, 30, 31, 47, 26, 6, 23]
+  split {[41, 30, 31, 47], [26, 6, 23]}: [41, 30, 31, 47], [26, 6, 23]
+----------------------------------------
+Contents: [41, 30, 31, 47, 26, 6, 23]
+  splitAlternate {[41, 31, 26, 23], [30, 47, 6]}: [41, 31, 26, 23], [30, 47, 6]
+----------------------------------------
+Contents: [41, 31, 26, 23], [30, 47, 6]
+  combine {[41, 30, 31, 47, 26, 6, 23]}: [41, 30, 31, 47, 26, 6, 23]
+----------------------------------------
+Contents: [], []
+  identical {true}: true
+Contents: [41, 30, 31, 47, 26, 6, 23], [41, 30, 31, 47, 26, 6, 23]
+  identical {true}: true
+Contents: [41, 30, 31, 47, 26, 6, 23], [6, 23, 26, 30, 31, 41, 47]
+  identical {false}: false
+----------------------------------------
+Contents: [0, 3, 1, 2, 6, 5, 4], [5, 6, 0, 2, 3, 4, 1]
+  intersection {[0, 3, 1, 2, 6, 5, 4]}: [0, 3, 1, 2, 6, 5, 4]
+Contents: [0, 3, 1, 2, 6, 5, 4], [999]
+  intersection {[]}: []
+----------------------------------------
+Contents: [0, 3, 1], [2, 6, 5, 4]
+  union {[0, 3, 1, 2, 6, 5, 4]}: [0, 3, 1, 2, 6, 5, 4]
+----------------------------------------
+SingleList<Character> characters = new SingleList<>();
+  append: CP213
+  append: David
+  append: Laurier
+  append: covid
+  Contents: [CP213, David, Laurier, covid]
+
+----------------------------------------
+Test List with strings
+xyz
+abc
+123
+string
+test
+
