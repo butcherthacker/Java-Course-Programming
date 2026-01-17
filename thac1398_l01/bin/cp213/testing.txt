@@ -1,0 +1,32 @@
+"""
+-------------------------------------------------------
+testing.txt
+CP213 Documentation Lab Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID: 169 061 398
+Email: thac1398@mylaurier.ca
+Version: 2024-09-18
+-------------------------------------------------------
+"""
+
+Please enter an integer ('q' to quit):1
+Please enter another integer ('q' to quit):2
+Please enter another integer ('q' to quit):3
+Please enter another integer ('q' to quit):4
+Please enter another integer ('q' to quit):hmmm
+'hmmm' is not an integer or 'q'.
+Please enter another integer ('q' to quit):testing
+'testing' is not an integer or 'q'.
+Please enter another integer ('q' to quit):testing123
+'testing123' is not an integer or 'q'.
+Please enter another integer ('q' to quit):q
+Total: 10
+----------------------------------------
+Lines: 80
+----------------------------------------
+Tokens: 236
+----------------------------------------
+Words: 6
+----------------------------------------
+Done
