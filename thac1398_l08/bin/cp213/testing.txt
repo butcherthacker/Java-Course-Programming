@@ -1,0 +1,36 @@
+"""
+-------------------------------------------------------
+testing.txt
+CP213 Documentation Lab Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID: 169 061 398
+Email: thac1398@mylaurier.ca
+Version: 2024-11-21
+-------------------------------------------------------
+"""
+
+Base Value: 100
+Height Value: 100
+Hypotenuse Value: 141.42
+
+
+Base Value: 0
+Height Value: 0
+Hypotenuse Value: 0
+
+Base Value: 1
+Height Value: 1
+Hypotenuse Value: 1.41
+
+Base Value: 7
+Height Value: 7
+Hypotenuse Value: 9.9
+
+Base Value: 10
+Height Value: 0
+Hypotenuse Value: 10
+
+Base Value: 12
+Height Value: 5
+Hypotenuse Value: 13
