@@ -1,0 +1,77 @@
+"""
+-------------------------------------------------------
+testing.txt
+CP213 Documentation Lab Testing
+-------------------------------------------------------
+Author: Angus Thacker
+ID: 169 061 398
+Email: thac1398@mylaurier.ca
+Version: 2024-11-07
+-------------------------------------------------------
+"""
+
+Test scannerTest
+
+Enter an integer ("Quit" to stop): 
+99
+Enter an integer ("Quit" to stop): 
+@
+That is not an interger!
+Enter an integer ("Quit" to stop): 
+#
+That is not an interger!
+Enter an integer ("Quit" to stop): 
+%
+That is not an interger!
+Enter an integer ("Quit" to stop): 
+-
+That is not an interger!
+Enter an integer ("Quit" to stop): 
+0
+Enter an integer ("Quit" to stop): 
+-0
+Enter an integer ("Quit" to stop): 
+-11
+Enter an integer ("Quit" to stop): 
+-99
+Enter an integer ("Quit" to stop): 
+*
+That is not an interger!
+Enter an integer ("Quit" to stop): 
+%
+That is not an interger!
+Enter an integer ("Quit" to stop): 
+$1
+That is not an interger!
+Enter an integer ("Quit" to stop): 
+#2
+That is not an interger!
+Enter an integer ("Quit" to stop): 
+abc
+That is not an interger!
+Enter an integer ("Quit" to stop): 
+{}
+That is not an interger!
+Enter an integer ("Quit" to stop): 
+"
+That is not an interger!
+Enter an integer ("Quit" to stop): 
+-2
+Enter an integer ("Quit" to stop): 
+Quit
+That is not an interger!
+Total: -13
+
+Test stringPrinter
+*****
+
+getMessage:
+Please Enter a Positive Number!
+
+toString:
+java.lang.Exception: Please Enter a Positive Number!
+
+printStackTrace:
+java.lang.Exception: Please Enter a Positive Number!
+	at cp213.Main.stringPrinter(Main.java:88)
+	at cp213.Main.main(Main.java:26)
